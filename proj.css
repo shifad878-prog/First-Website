@@ -1,0 +1,44 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #D14836;
+    font-family: Arial, sans-serif;
+}
+header {
+    padding: 10px;
+}
+header h1 {
+    color: white;
+    font-size: 3rem;
+}
+header p {
+    color: white;
+}
+nav {
+    background-color: white;
+}
+#links {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    
+}
+.box-1 {
+    background-color: rgb(238, 66, 66);
+    margin: 5px;
+    padding: 7px;
+    width: 15vw;
+    border-radius: 20px;
+    color: white;
+}
+#box-1:hover {
+    background-color: beige;
+}
+.main {
+    background-color: white;
+    margin: 0px;
+}
+    
